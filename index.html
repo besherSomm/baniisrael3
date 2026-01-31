@@ -1,0 +1,1519 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>نتائج السلالات الكروموسومية Y لبني إسرائيل: ملخص الأبحاث الوراثية والتحليل التاريخي-ديني</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <style>
+        :root {
+            --primary: #8B5A3C;
+            --secondary: #D4A574;
+            --accent: #E8D5C4;
+            --neutral: #F5F1EB;
+            --base: #FFFFFF;
+            --text: #2C1810;
+            --text-light: #6B5B45;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, var(--neutral) 0%, var(--base) 100%);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        
+        .serif {
+            font-family: 'Crimson Text', serif;
+        }
+        
+        .toc-fixed {
+            position: fixed;
+            left: 0;
+            top: 0;
+            height: 100vh;
+            width: 280px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-left: 1px solid var(--accent);
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 2rem 1.5rem;
+            box-shadow: -4px 0 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .main-content {
+            margin-right: 0;
+            min-height: 100vh;
+        }
+        
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+        
+        .bento-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--accent);
+            border-radius: 16px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .bento-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(139, 90, 60, 0.15);
+        }
+        
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), transparent);
+            margin: 3rem 0;
+            border-radius: 1px;
+        }
+        
+        .chart-container {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            margin: 2rem 0;
+        }
+        
+        .citation-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted var(--primary);
+            transition: all 0.2s ease;
+        }
+        
+        .citation-link:hover {
+            background: var(--accent);
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+            border-bottom: none;
+        }
+        
+        .pull-quote {
+            border-right: 4px solid var(--secondary);
+            background: linear-gradient(90deg, var(--accent), transparent);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            font-style: italic;
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+        
+        .data-highlight {
+            background: linear-gradient(90deg, var(--secondary), var(--accent));
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-weight: 600;
+            display: inline-block;
+        }
+        
+        .toc-link {
+            display: block;
+            padding: 0.5rem 0;
+            color: var(--text-light);
+            text-decoration: none;
+            border-right: 2px solid transparent;
+            padding-right: 1rem;
+            transition: all 0.2s ease;
+        }
+        
+        .toc-link:hover, .toc-link.active {
+            color: var(--primary);
+            border-right-color: var(--primary);
+            background: var(--accent);
+            margin-right: -1.5rem;
+            padding-right: 1.5rem;
+        }
+        
+        .toc-link.level-2 {
+            padding-right: 2rem;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 1024px) {
+            .toc-fixed {
+                transform: translateX(-100%);
+                transition: transform 0.3s ease;
+            }
+            
+            .toc-fixed.mobile-open {
+                transform: translateX(0);
+            }
+            
+            .main-content {
+                margin-right: 0;
+            }
+            
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+            .mermaid-control-btn:not(.reset-zoom) {
+                display: none;
+            }
+            .mermaid-controls {
+                top: auto;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            .hero-grid h1 {
+                font-size: 2rem;
+            }
+            .hero-grid p.text-lg {
+                font-size: 1rem;
+            }
+            .hero-grid h2 {
+                font-size: 1.5rem;
+            }
+            .hero-grid .gap-4, .bento-card {
+                overflow-wrap: break-word;
+            }
+            .bento-card > h3 {
+                font-size: 1.25rem;
+            }
+        }
+        
+        /* Mermaid Chart Styling */
+        .mermaid-container {
+            display: flex;
+            justify-content: center;
+            min-height: 300px;
+            max-height: 800px;
+            background: #ffffff;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mermaid-container .mermaid {
+            width: 100%;
+            max-width: 100%;
+            height: 100%;
+            cursor: grab;
+            transition: transform 0.3s ease;
+            transform-origin: center center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            touch-action: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        .mermaid-container .mermaid svg {
+            max-width: 100%;
+            height: 100%;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .mermaid-container .mermaid:active {
+            cursor: grabbing;
+        }
+
+        .mermaid-container.zoomed .mermaid {
+            height: 100%;
+            width: 100%;
+            cursor: grab;
+        }
+
+        .mermaid-controls {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            display: flex;
+            gap: 10px;
+            z-index: 20;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 8px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .mermaid-control-btn {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            padding: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: #374151;
+            font-size: 14px;
+            min-width: 36px;
+            height: 36px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mermaid-control-btn:hover {
+            background: #f8fafc;
+            border-color: #3b82f6;
+            color: #3b82f6;
+            transform: translateY(-1px);
+        }
+
+        .mermaid-control-btn:active {
+            transform: scale(0.95);
+        }
+    </style>
+  <base target="_blank">
+</head>
+
+  <body>
+    <!-- Toggle button for small screens -->
+    <button id="toc-toggle" class="fixed top-4 left-4 z-50 p-2 bg-white rounded shadow md:hidden">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Table of Contents -->
+    <nav class="toc-fixed" id="toc">
+      <div class="mb-8">
+        <h3 class="serif text-xl font-semibold text-gray-800 mb-4">فهرس المحتويات</h3>
+        <div class="space-y-1">
+          <a href="#introduction" class="toc-link">التعريف ببني إسرائيل</a>
+          <a href="#introduction-definition" class="toc-link level-2">المصطلح والدلالات</a>
+          <a href="#introduction-groups" class="toc-link level-2">المجموعات المدّعية</a>
+
+          <a href="#genetic-evidence" class="toc-link">الأدلة الوراثية الرئيسية</a>
+          <a href="#genomic-study" class="toc-link level-2">الدراسة الجينومية الشاملة</a>
+          <a href="#y-chromosome" class="toc-link level-2">تحليل الكروموسوم Y</a>
+
+          <a href="#haplogroups" class="toc-link">السلالة الكروموسومية Y</a>
+          <a href="#cmh" class="toc-link level-2">النمط الفردي الكوهيني</a>
+          <a href="#j1-z18271" class="toc-link level-2">الهابلوغروب J1-Z18271</a>
+
+          <a href="#comparative" class="toc-link">التحليل المقارن</a>
+          <a href="#jewish-groups" class="toc-link level-2">المجموعات اليهودية الأخرى</a>
+          <a href="#samaritans" class="toc-link level-2">السامريون</a>
+
+          <a href="#limitations" class="toc-link">التحديات والقيود</a>
+          <a href="#current-limitations" class="toc-link level-2">قيود الدراسات الحالية</a>
+
+          <a href="#conclusion" class="toc-link">الخلاصة والاستنتاجات</a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-8 border-t border-gray-200">
+        <p class="text-xs text-gray-500 mb-2">ملخص سريع</p>
+        <div class="p-3 bg-amber-50 rounded-lg">
+          <p class="text-sm font-medium text-amber-800">السلالة الأرجح: <span class="data-highlight">J1-Z18271</span></p>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Hero Section -->
+      <section class="min-h-screen relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50 opacity-60"></div>
+
+        <div class="relative z-10 container mx-auto px-8 py-16">
+          <div class="hero-grid mb-16">
+            <!-- Main Title Area -->
+            <div class="space-y-8">
+              <div class="space-y-4">
+                <h1 class="serif text-5xl font-bold text-gray-900 leading-tight">
+                  نتائج السلالات الكروموسومية Y لبني إسرائيل
+                </h1>
+                <p class="serif text-2xl text-gray-700 italic">
+                  ملخص الأبحاث الوراثية والتحليل التاريخي-ديني
+                </p>
+              </div>
+
+              <div class="pull-quote">
+                &#34;السلالة الكروموسومية Y الأرجح لبني إسرائيل هي J1-Z18271، وتحديداً فروعها الفرعية المرتبطة بالنمط الفردي الكوهيني (CMH)&#34;
+              </div>
+            </div>
+
+            <!-- Key Highlights Grid -->
+            <div class="space-y-4">
+              <div class="bento-card">
+                <div class="flex items-center mb-3">
+                  <i class="fas fa-dna text-2xl text-amber-600 mr-3"></i>
+                  <h3 class="serif text-lg font-semibold">السلالة الرئيسية</h3>
+                </div>
+                <div class="text-3xl font-bold text-amber-700 mb-2">J1-Z18271</div>
+                <p class="text-sm text-gray-600">مرتبطة بالنمط الكوهيني المميز</p>
+              </div>
+
+              <div class="bento-card">
+                <div class="flex items-center mb-3">
+                  <i class="fas fa-microscope text-2xl text-blue-600 mr-3"></i>
+                  <h3 class="serif text-lg font-semibold">أدلة علمية</h3>
+                </div>
+                <div class="space-y-2 text-sm">
+                  <div class="flex justify-between">
+                    <span>بيني إسرائيل (الهند)</span>
+                    <span class="data-highlight">دراسة واسعة</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span>الكوهانيم اليهود</span>
+                    <span class="data-highlight">تطابق عالي</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span>السامريون</span>
+                    <span class="data-highlight">80-85%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bento-card">
+                <div class="flex items-center mb-3">
+                  <i class="fas fa-clock text-2xl text-green-600 mr-3"></i>
+                  <h3 class="serif text-lg font-semibold">العمر التقديري</h3>
+                </div>
+                <div class="text-2xl font-bold text-green-700 mb-2">2,650-3,280 سنة</div>
+                <p class="text-sm text-gray-600">يتوافق مع الفترة التوراتية</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual Element -->
+          <div class="mt-8">
+            <img src="https://kimi-web-img.moonshot.cn/img/zahraa.mr/07297cc9a057a9d71f91718cd7dccf7de4c8e971.webp" alt="تصوير فني لشجرة العائلة الوراثية" class="w-full h-64 object-cover rounded-2xl shadow-lg opacity-80" size="medium" aspect="wide" query="شجرة عائلة وراثية" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+          </div>
+        </div>
+      </section>
+
+      <!-- Introduction Section -->
+      <section id="introduction" class="py-16 px-8">
+        <div class="container mx-auto max-w-4xl">
+          <h2 class="serif text-4xl font-bold mb-8 text-center">التعريف ببني إسرائيل والسياق التاريخي-الديني</h2>
+
+          <div class="section-divider"></div>
+
+          <div id="introduction-definition">
+            <h3 class="serif text-2xl font-semibold mb-6">المصطلح والدلالات</h3>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-4">&#34;بني إسرائيل&#34; في النصوص الدينية</h4>
+                <p class="mb-4">يشير مصطلح <strong>&#34;بني إسرائيل&#34;</strong> (בְּנֵי יִשְׂרָאֵל / Banī Isrāʾīl) في النصوص الدينية والتاريخية إلى ذرية النبي <strong>يعقوب (إسرائيل)</strong>، الذي يُعتبر الجد الأبوي للشعب الإسرائيلي القديم.</p>
+
+                <div class="mt-4 p-4 bg-blue-50 rounded-lg">
+                  <div class="flex items-center mb-2">
+                    <i class="fas fa-book text-blue-600 mr-2"></i>
+                    <span class="font-medium text-blue-800">التواجد في النصوص المقدسة</span>
+                  </div>
+                  <ul class="text-sm text-blue-700 space-y-1">
+                    <li>• التوراة: أكثر من 130 مرة</li>
+                    <li>• القرآن الكريم: 43 مرة</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-4">الاختلاف بين المصطلحات</h4>
+                <p class="mb-4">من الضروري التمييز بين المصطلح العام <strong>&#34;بني إسرائيل&#34;</strong> وبين <strong>&#34;بيني إسرائيل&#34; (Bene Israel)</strong> كاسم محدد لمجموعة عرقية-دينية في الهند.</p>
+
+                <div class="mt-4 p-4 bg-green-50 rounded-lg">
+                  <div class="flex items-center mb-2">
+                    <i class="fas fa-map-marker-alt text-green-600 mr-2"></i>
+                    <span class="font-medium text-green-800">موقع بيني إسرائيل</span>
+                  </div>
+                  <p class="text-sm text-green-700">منطقة كونكان على الساحل الغربي للهند - المجموعة الأكثر دراسة وراثياً</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="introduction-groups">
+            <h3 class="serif text-2xl font-semibold mb-6">المجموعات المدّعية للنسب الإسرائيلي</h3>
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-3 flex items-center">
+                  <i class="fas fa-star text-yellow-500 mr-2"></i>
+                  بيني إسرائيل في الهند
+                </h4>
+                <p class="text-sm mb-3">المجموعة الأكثر دراسة وتوثيقاً. يقدر عددهم التاريخي بحوالي 20,000 نسمة.</p>
+                <div class="text-xs text-gray-600">
+                  <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4806850/" class="citation-link">دراسة PLOS ONE 2016</a>
+                </div>
+              </div>
+
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-3 flex items-center">
+                  <i class="fas fa-mountain text-gray-600 mr-2"></i>
+                  البشتون في باكستان وأفغانستان
+                </h4>
+                <p class="text-sm mb-3">50-60 مليون نسمة، لكن تفتقر إلى الدعم الوراثي القاطع.</p>
+                <div class="text-xs text-gray-600">
+                  سلالات سائدة: R1a-Z93, L-M20
+                </div>
+              </div>
+
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-3 flex items-center">
+                  <i class="fas fa-temple text-purple-600 mr-2"></i>
+                  السامريون في فلسطين التاريخية
+                </h4>
+                <p class="text-sm mb-3">حوالي 800 فرد، يحملون أعلى معدلات النمط الكوهيني (80-85%).</p>
+                <div class="text-xs text-gray-600">
+                  <a href="https://rationalbelief.org.il/wp-content/uploads/2016/07/Tracing_the_yDNA_Lineage_of_Aharon_Aaron.pdf" class="citation-link">دراسة السامريين</a>
+                </div>
+              </div>
+
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-3 flex items-center">
+                  <i class="fas fa-search text-red-500 mr-2"></i>
+                  بني مناسه في الهند
+                </h4>
+                <p class="text-sm mb-3">حوالي 10,000 نسمة، لكن الدراسات الوراثية مخيبة للآمال.</p>
+                <div class="text-xs text-gray-600">
+                  سلالات سائدة: O-M122, O-M95
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Genetic Evidence Section -->
+      <section id="genetic-evidence" class="py-16 px-8 bg-gradient-to-br from-blue-50 to-indigo-50">
+        <div class="container mx-auto max-w-6xl">
+          <h2 class="serif text-4xl font-bold mb-8 text-center">الأدلة الوراثية الرئيسية: بيني إسرائيل كنموذج</h2>
+
+          <div class="section-divider"></div>
+
+          <div id="genomic-study">
+            <h3 class="serif text-2xl font-semibold mb-6">الدراسة الجينومية الشاملة (PLOS ONE 2016)</h3>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg mb-8">
+              <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                  <h4 class="font-semibold text-lg mb-4">منهجية البحث</h4>
+                  <ul class="space-y-3">
+                    <li class="flex items-start">
+                      <i class="fas fa-users text-blue-500 mr-3 mt-1"></i>
+                      <span><strong>حجم العينة:</strong> 18 فرداً من بيني إسرائيل</span>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-microscope text-green-500 mr-3 mt-1"></i>
+                      <span><strong>التقنية:</strong> مصفوفات SNP عالية الكثافة</span>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-dna text-purple-500 mr-3 mt-1"></i>
+                      <span><strong>عدد المتغيرات:</strong> 513,581 SNP أوتوسومي</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 class="font-semibold text-lg mb-4">المجموعات المقارنة</h4>
+                  <div class="space-y-2">
+                    <div class="flex justify-between items-center p-2 bg-gray-50 rounded">
+                      <span class="text-sm">مجموعات يهودية</span>
+                      <span class="data-highlight text-xs">مختلفة</span>
+                    </div>
+                    <div class="flex justify-between items-center p-2 bg-gray-50 rounded">
+                      <span class="text-sm">مجموعات هندية وباكستانية</span>
+                      <span class="data-highlight text-xs">41 مجموعة</span>
+                    </div>
+                    <div class="flex justify-between items-center p-2 bg-gray-50 rounded">
+                      <span class="text-sm">مشروع HapMap3</span>
+                      <span class="data-highlight text-xs">486 فرداً</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 text-sm text-gray-600">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4806850/" class="citation-link">
+                  <i class="fas fa-external-link-alt mr-1"></i>
+                  Glicksman &amp; Keinan, PLOS ONE 2016
+                </a>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-3">النتيجة الرئيسية</h4>
+                <p class="text-sm mb-3">خليط وراثي يهودي-هندي بنسب متساوية تقريباً (40-60%)</p>
+                <div class="w-full bg-gray-200 rounded-full h-2">
+                  <div class="bg-gradient-to-r from-blue-500 to-green-500 h-2 rounded-full" style="width: 50%"></div>
+                </div>
+              </div>
+
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-3">توقيت الاختلاط</h4>
+                <div class="text-2xl font-bold text-amber-600 mb-1">19-33 جيلاً</div>
+                <p class="text-sm">حوالي 475-990 سنة مضت (القرون 11-16 م)</p>
+              </div>
+
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-3">طبيعة الاختلاط</h4>
+                <p class="text-sm mb-2">منحاز جنسياً: 60-80% من السلف الأبوي يهودي</p>
+                <div class="flex justify-between text-xs">
+                  <span class="text-blue-600">ذكور يهود</span>
+                  <span class="text-green-600">إناث هنديات</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="y-chromosome">
+            <h3 class="serif text-2xl font-semibold mb-6">تحليل الكروموسوم Y والحبل السري</h3>
+
+            <div class="bg-white rounded-xl p-6 shadow-lg mb-6">
+              <h4 class="font-semibold text-lg mb-4">الاكتشافات الرئيسية</h4>
+
+              <div class="grid md:grid-cols-2 gap-6">
+                <div class="space-y-4">
+                  <div class="p-4 bg-red-50 rounded-lg">
+                    <h5 class="font-medium text-red-800 mb-2">غياب السلالة الهندية الشائعة</h5>
+                    <p class="text-sm text-red-700">السلالة M5a1d شبه مفقودة لدى بيني إسرائيل</p>
+                  </div>
+
+                  <div class="p-4 bg-green-50 rounded-lg">
+                    <h5 class="font-medium text-green-800 mb-2">ارتفاع النمط الكوهيني</h5>
+                    <p class="text-sm text-green-700">تكرار CMH يصل إلى 20-30% لدى الذكور</p>
+                  </div>
+                </div>
+
+                <div class="space-y-4">
+                  <div class="p-4 bg-blue-50 rounded-lg">
+                    <h5 class="font-medium text-blue-800 mb-2">أصل شرق أوسطي محتمل</h5>
+                    <p class="text-sm text-blue-700">دلائل على أن المؤسسين الذكور من خارج شبه القارة</p>
+                  </div>
+
+                  <div class="p-4 bg-purple-50 rounded-lg">
+                    <h5 class="font-medium text-purple-800 mb-2">تنوع في الأصول الأمومية</h5>
+                    <p class="text-sm text-purple-700">سلالات ميتوكوندريالية متنوعة تشير إلى أصول أمومية متعددة</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pull-quote">
+              &#34;هذا الاكتشاف يُشكل أقوى دليل وراثي على الأصل اليهودي الذكوري للمجموعة&#34;
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Haplogroups Section -->
+      <section id="haplogroups" class="py-16 px-8">
+        <div class="container mx-auto max-w-6xl">
+          <h2 class="serif text-4xl font-bold mb-8 text-center">السلالة الكروموسومية Y المرتبطة ببني إسرائيل</h2>
+
+          <div class="section-divider"></div>
+
+          <div id="cmh">
+            <h3 class="serif text-2xl font-semibold mb-6">النمط الفردي الكوهيني (Cohen Modal Haplotype - CMH)</h3>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg mb-8">
+              <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                  <h4 class="font-semibold text-lg mb-4">التعريف والخصائص</h4>
+                  <p class="mb-4">يُعد <strong>النمط الفردي الكوهيني (CMH)</strong> من أشهر العلامات الوراثية المرتبطة بالتاريخ اليهودي. اكتُشف في <a href="https://selfhack.com/blog/cohen-modal-haplotype/" class="citation-link">دراسة Nature عام 1997</a> بقيادة كارل سكوريكي.</p>
+
+                  <div class="mt-4 p-4 bg-gray-50 rounded-lg">
+                    <h5 class="font-medium mb-2">العلامات الست الأساسية:</h5>
+                    <div class="grid grid-cols-2 gap-2 text-sm">
+                      <div>DYS393: <span class="font-bold">12</span></div>
+                      <div>DYS390: <span class="font-bold">23</span></div>
+                      <div>DYS19: <span class="font-bold">14</span></div>
+                      <div>DYS391: <span class="font-bold">10</span></div>
+                      <div>DYS392: <span class="font-bold">11</span></div>
+                      <div>DYS388: <span class="font-bold">16</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="font-semibold text-lg mb-4">الارتباط بالكوهانيم</h4>
+                  <p class="mb-3">الكوهانيم هم الفئة الكهنوتية التي تدّعي النسب من <strong>هارون، شقيق النبي موسى</strong>.</p>
+
+                  <div class="space-y-3">
+                    <div class="flex justify-between items-center p-3 bg-blue-50 rounded">
+                      <span class="text-sm">الكوهانيم</span>
+                      <span class="data-highlight text-xs">~50%</span>
+                    </div>
+                    <div class="flex justify-between items-center p-3 bg-gray-50 rounded">
+                      <span class="text-sm">اليهود العاديين</span>
+                      <span class="data-highlight text-xs">5-10%</span>
+                    </div>
+                    <div class="flex justify-between items-center p-3 bg-red-50 rounded">
+                      <span class="text-sm">السكان غير اليهود</span>
+                      <span class="data-highlight text-xs">~0%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="chart-container">
+              <h4 class="font-semibold text-lg mb-4">العمر التقديري للنمط الكوهيني</h4>
+              <div class="grid md:grid-cols-3 gap-4 text-center">
+                <div class="p-4">
+                  <div class="text-2xl font-bold text-blue-600 mb-2">2,650 سنة</div>
+                  <p class="text-sm">Skorecki et al. 1997</p>
+                </div>
+                <div class="p-4">
+                  <div class="text-2xl font-bold text-green-600 mb-2">3,190 ± 1,090 سنة</div>
+                  <p class="text-sm">Hammer et al. 2009</p>
+                </div>
+                <div class="p-4">
+                  <div class="text-2xl font-bold text-purple-600 mb-2">2,638-3,280 سنة</div>
+                  <p class="text-sm">YFull 2016</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="j1-z18271">
+            <h3 class="serif text-2xl font-semibold mb-6">الهابلوغروب J1-Z18271 كمرشح رئيسي</h3>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg mb-8">
+              <div class="mb-6">
+                <h4 class="font-semibold text-lg mb-4">التصنيف والتفرعات</h4>
+                <div class="mermaid-container">
+                  <div class="mermaid-controls">
+                    <button class="mermaid-control-btn zoom-in" title="تكبير">
+                      <i class="fas fa-search-plus"></i>
+                    </button>
+                    <button class="mermaid-control-btn zoom-out" title="تصغير">
+                      <i class="fas fa-search-minus"></i>
+                    </button>
+                    <button class="mermaid-control-btn reset-zoom" title="إعادة تعيين">
+                      <i class="fas fa-expand-arrows-alt"></i>
+                    </button>
+                    <button class="mermaid-control-btn fullscreen" title="عرض كامل">
+                      <i class="fas fa-expand"></i>
+                    </button>
+                  </div>
+                  <div class="mermaid">
+                    graph TD
+                    A[&#34;J-M304&#34;] --&gt; B[&#34;J1-M267&#34;]
+                    B --&gt; C[&#34;J1-P58&#34;]
+                    C --&gt; D[&#34;J1-Z18271&#34;]
+                    D --&gt; E[&#34;J1-ZS227&#34;]
+                    E --&gt; F[&#34;J1-S17446&#34;]
+
+                    classDef default fill:#f8f9fa,stroke:#8B5A3C,stroke-width:3px,color:#2C1810
+                    classDef highlight fill:#E8D5C4,stroke:#D4A574,stroke-width:3px,color:#2C1810
+                    classDef branch fill:#D4A574,stroke:#8B5A3C,stroke-width:2px,color:#FFFFFF
+
+                    class D,E,F highlight
+                    class A,B,C default
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="font-semibold mb-3">الارتباط بالنسب الكهنوتي</h4>
+                  <ul class="space-y-2 text-sm">
+                    <li class="flex items-start">
+                      <i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>
+                      <span>~46-50% من الكوهانيم ينتمون إلى J1-P58</span>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>
+                      <span>الغالبية العظمى تحمل Z18271 أو فروعه</span>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>
+                      <span>متسق عبر المجموعات اليهودية المختلفة</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 class="font-semibold mb-3">الدراسات الحديثة</h4>
+                  <p class="text-sm mb-3">أدت تقنيات <strong>التسلسل الكامل للكروموسوم Y (Big Y)</strong> إلى تحديد أكثر من 25 تفرعاً فرعياً تحت Z18271.</p>
+                  <div class="text-xs text-gray-600">
+                    <a href="https://rationalbelief.org.il/wp-content/uploads/2016/07/Tracing_the_yDNA_Lineage_of_Aharon_Aaron.pdf" class="citation-link">
+                      <i class="fas fa-external-link-alt mr-1"></i>
+                      دراسة Tracing the yDNA Lineage of Aharon
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pull-quote">
+              &#34;التواجد في بيني إسرائيل: دلائل من شجرة العائلة الجينية تُشير إلى وجود J-M267 بتردد مرتفع وتطابق مع قيم CMH&#34;
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparative Analysis Section -->
+      <section id="comparative" class="py-16 px-8 bg-gradient-to-br from-purple-50 to-pink-50">
+        <div class="container mx-auto max-w-6xl">
+          <h2 class="serif text-4xl font-bold mb-8 text-center">التحليل المقارن مع المجموعات اليهودية الأخرى</h2>
+
+          <div class="section-divider"></div>
+
+          <div id="jewish-groups">
+            <h3 class="serif text-2xl font-semibold mb-6">اليهود الأشكناز والسفارد والمزراحيون</h3>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg mb-8">
+              <h4 class="font-semibold text-lg mb-4">التشابهات في السلالة J1-Z18271 والنمط الكوهيني</h4>
+
+              <div class="overflow-x-auto">
+                <table class="w-full text-sm">
+                  <thead>
+                    <tr class="border-b border-gray-200">
+                      <th class="text-right py-3 px-4">المجموعة</th>
+                      <th class="text-center py-3 px-4">تكرار J1-Z18271/CMH</th>
+                      <th class="text-left py-3 px-4">ملاحظات</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-gray-100">
+                    <tr>
+                      <td class="py-3 px-4 font-medium">الكوهانيم الأشكناز</td>
+                      <td class="py-3 px-4 text-center">
+                        <span class="data-highlight text-xs">~35-40%</span>
+                      </td>
+                      <td class="py-3 px-4 text-sm">تركيز عالٍ في S17446</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 px-4 font-medium">الكوهانيم السفارد</td>
+                      <td class="py-3 px-4 text-center">
+                        <span class="data-highlight text-xs">~40-45%</span>
+                      </td>
+                      <td class="py-3 px-4 text-sm">تنوع في الفروع الفرعية</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 px-4 font-medium">الكوهانيم المزراحيون</td>
+                      <td class="py-3 px-4 text-center">
+                        <span class="data-highlight text-xs">~45-50%</span>
+                      </td>
+                      <td class="py-3 px-4 text-sm">أقرب إلى السلالة &#34;الأصلية&#34;</td>
+                    </tr>
+                    <tr class="bg-blue-50">
+                      <td class="py-3 px-4 font-medium">بيني إسرائيل</td>
+                      <td class="py-3 px-4 text-center">
+                        <span class="data-highlight text-xs">~20-30%</span>
+                      </td>
+                      <td class="py-3 px-4 text-sm">تشابه مع المزراحيين</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="bento-card">
+              <h4 class="font-semibold text-lg mb-3">الاختلافات الملحوظة</h4>
+              <p class="text-sm mb-3">غياب السلالات الأوروبية (R1b, R1a) في بيني إسرائيل يُشير إلى أن أصلهم اليهودي <strong>سبق التشتت الأوروبي</strong> لليهود.</p>
+              <div class="flex items-center text-xs text-gray-600">
+                <i class="fas fa-info-circle mr-1"></i>
+                <span>هذا يدعم أصلاً مزراحياً (شرقياً) لبيني إسرائيل</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="samaritans">
+            <h3 class="serif text-2xl font-semibold mt-12 mb-6">السامريون: القرابة الوراثية العالية</h3>
+
+            <div class="grid md:grid-cols-2 gap-8">
+              <div class="bg-white rounded-xl p-6 shadow-lg">
+                <h4 class="font-semibold text-lg mb-4">مقارنة بين السامريين والكوهانيم</h4>
+
+                <div class="space-y-4">
+                  <div class="flex justify-between items-center p-3 bg-blue-50 rounded">
+                    <span class="text-sm">تكرار J1-Z18271/CMH</span>
+                    <div class="text-right">
+                      <div class="font-bold text-blue-600">80-85%</div>
+                      <div class="text-xs text-gray-600">للسامريين</div>
+                    </div>
+                  </div>
+
+                  <div class="flex justify-between items-center p-3 bg-green-50 rounded">
+                    <span class="text-sm">التطابق مع eCMH</span>
+                    <div class="text-right">
+                      <div class="font-bold text-green-600">83.3%</div>
+                      <div class="text-xs text-gray-600">قرابة وراثية</div>
+                    </div>
+                  </div>
+
+                  <div class="flex justify-between items-center p-3 bg-purple-50 rounded">
+                    <span class="text-sm">العزلة الزواجية</span>
+                    <div class="text-right">
+                      <div class="font-bold text-purple-600">صارمة جداً</div>
+                      <div class="text-xs text-gray-600">مقارنة باليهود</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bento-card">
+                <h4 class="font-semibold text-lg mb-4">دلالة القرابة العالية</h4>
+                <p class="text-sm mb-3">تدعم فرضية <strong>استمرارية خط ذكري من العصر الحديدي</strong> (~900-500 ق.م)، وتُقدم معياراً مرجعياً لتقييم المجموعات المدّعية الأخرى.</p>
+
+                <div class="mt-4 p-3 bg-amber-50 rounded">
+                  <i class="fas fa-lightbulb text-amber-600 mr-2"></i>
+                  <span class="text-sm text-amber-800">إذا كانت بيني إسرائيل تحمل نفس التوقيع الوراثي، فهذا يُعزز مصداقية ادّعاءاتهم</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pull-quote mt-8">
+              &#34;السامريون يُعتبرون من أهم المجموعات من الناحية الوراثية، إذ يدّعون النسب المباشر من سبطي أفرايم ومنسى واللاويين&#34;
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Limitations Section -->
+      <section id="limitations" class="py-16 px-8">
+        <div class="container mx-auto max-w-6xl">
+          <h2 class="serif text-4xl font-bold mb-8 text-center">التحديات والقيود في البحث الوراثي</h2>
+
+          <div class="section-divider"></div>
+
+          <div id="current-limitations">
+            <h3 class="serif text-2xl font-semibold mb-6">قيود الدراسات الحالية</h3>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+              <div class="bg-white rounded-xl p-6 shadow-lg">
+                <div class="flex items-center mb-4">
+                  <i class="fas fa-exclamation-triangle text-amber-500 text-xl mr-3"></i>
+                  <h4 class="font-semibold text-lg">قيود دراسة بيني إسرائيل الرئيسية</h4>
+                </div>
+                <ul class="space-y-3 text-sm">
+                  <li class="flex items-start">
+                    <i class="fas fa-minus-circle text-red-500 mr-2 mt-1 text-xs"></i>
+                    <span>غياب تحليل تفصيلي للسلالات الفرعية بسبب محدودية العينات الذكورية</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-minus-circle text-red-500 mr-2 mt-1 text-xs"></i>
+                    <span>لا نملك تأكيداً مباشراً للتفرعات الدقيقة تحت Z18271</span>
+                  </li>
+                  <li class="flex items-start">
+                    <i class="fas fa-minus-circle text-red-500 mr-2 mt-1 text-xs"></i>
+                    <span>غالبية العينات كانت من الإناث، مما يحد من تحليل الكروموسوم Y</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="bg-white rounded-xl p-6 shadow-lg">
+                <div class="flex items-center mb-4">
+                  <i class="fas fa-search text-blue-500 text-xl mr-3"></i>
+                  <h4 class="font-semibold text-lg">صعوبة الحصول على عينات</h4>
+                </div>
+                <div class="space-y-3">
+                  <div class="p-3 bg-gray-50 rounded">
+                    <div class="flex justify-between items-center">
+                      <span class="text-sm font-medium">البشتون</span>
+                      <span class="text-xs text-red-600">دراسات محدودة، غير حاسمة</span>
+                    </div>
+                    <p class="text-xs text-gray-600 mt-1">عدم الاستقرار السياسي، صعوبة الوصول</p>
+                  </div>
+                  <div class="p-3 bg-gray-50 rounded">
+                    <div class="flex justify-between items-center">
+                      <span class="text-sm font-medium">بني مناسه</span>
+                      <span class="text-xs text-red-600">دراسات سلبية</span>
+                    </div>
+                    <p class="text-xs text-gray-600 mt-1">رفض المجتمع، انحياز سياسي</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+              <h4 class="font-semibold text-lg mb-4">التعقيدات في تأريخ الأحداث التاريخية</h4>
+
+              <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                  <h5 class="font-medium mb-3 text-red-700">المشاكل الرئيسية</h5>
+                  <ul class="space-y-2 text-sm">
+                    <li class="flex items-start">
+                      <i class="fas fa-times-circle text-red-500 mr-2 mt-1"></i>
+                      <span>افتراضات معدل الطفرة تختلف بعامل 2-3 بين الدراسات</span>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-times-circle text-red-500 mr-2 mt-1"></i>
+                      <span>اختلاف في تقدير طول الجيل البشري (25 سنة؟ 30 سنة؟)</span>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-times-circle text-red-500 mr-2 mt-1"></i>
+                      <span>النماذج الديموغرافية المبسطة</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h5 class="font-medium mb-3 text-amber-700">التأثيرات</h5>
+                  <ul class="space-y-2 text-sm">
+                    <li class="flex items-start">
+                      <i class="fas fa-arrow-right text-amber-500 mr-2 mt-1"></i>
+                      <span>هوامش عدم يقين كبيرة في التقديرات الزمنية</span>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-arrow-right text-amber-500 mr-2 mt-1"></i>
+                      <span>صعوبة التمييز بين الاختلاط المتكرر والاختلاط الواحد</span>
+                    </li>
+                    <li class="flex items-start">
+                      <i class="fas fa-arrow-right text-amber-500 mr-2 mt-1"></i>
+                      <span>يجب أخذ التقديرات الزمنية بحذر</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conclusion Section -->
+      <section id="conclusion" class="py-16 px-8 bg-gradient-to-br from-green-50 to-teal-50">
+        <div class="container mx-auto max-w-6xl">
+          <h2 class="serif text-4xl font-bold mb-8 text-center">الخلاصة والاستنتاجات</h2>
+
+          <div class="section-divider"></div>
+
+          <div class="bg-white rounded-xl p-8 shadow-lg mb-8">
+            <div class="text-center mb-8">
+              <div class="inline-block p-6 bg-gradient-to-r from-amber-100 to-yellow-100 rounded-2xl">
+                <h3 class="serif text-2xl font-bold text-amber-800 mb-2">الإجابة المختصرة</h3>
+                <div class="text-4xl font-bold text-amber-700 mb-2">J1-Z18271</div>
+                <p class="text-lg text-amber-600">السلالة الكروموسومية Y الأرجح لبني إسرائيل</p>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+              <div>
+                <h4 class="font-semibold text-lg mb-4">الأدلة الداعمة</h4>
+                <div class="space-y-4">
+                  <div class="p-4 bg-green-50 rounded-lg">
+                    <div class="flex items-center mb-2">
+                      <i class="fas fa-check-circle text-green-600 mr-2"></i>
+                      <span class="font-medium text-green-800">بيني إسرائيل (الهند)</span>
+                    </div>
+                    <p class="text-sm text-green-700">خليط يهودي-هندي، نمط كوهيني مرتفع، أصل ذكوري شرق أوسطي</p>
+                  </div>
+
+                  <div class="p-4 bg-blue-50 rounded-lg">
+                    <div class="flex items-center mb-2">
+                      <i class="fas fa-check-circle text-blue-600 mr-2"></i>
+                      <span class="font-medium text-blue-800">الكوهانيم اليهود</span>
+                    </div>
+                    <p class="text-sm text-blue-700">تركيز غير عالي لـ J1-Z18271، عمر يتوافق مع الفترة التوراتية</p>
+                  </div>
+
+                  <div class="p-4 bg-purple-50 rounded-lg">
+                    <div class="flex items-center mb-2">
+                      <i class="fas fa-check-circle text-purple-600 mr-2"></i>
+                      <span class="font-medium text-purple-800">السامريون</span>
+                    </div>
+                    <p class="text-sm text-purple-700">أعلى تكرار للنمط الكوهيني، قرابة عالية مع الكوهانيم، عزلة تاريخية</p>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h4 class="font-semibold text-lg mb-4">جدول القوة والمصدر</h4>
+                <div class="overflow-x-auto">
+                  <table class="w-full text-sm">
+                    <thead>
+                      <tr class="border-b border-gray-200">
+                        <th class="text-right py-2 px-3">الدليل</th>
+                        <th class="text-center py-2 px-3">القوة</th>
+                        <th class="text-left py-2 px-3">المصدر</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                      <tr>
+                        <td class="py-2 px-3">ارتفاع CMH في بيني إسرائيل</td>
+                        <td class="py-2 px-3 text-center">
+                          <span class="data-highlight text-xs">قوي</span>
+                        </td>
+                        <td class="py-2 px-3">
+                          <a href="https://download.yutorah.org/2014/1053/813258/dna-evidence-for-the-bene-israel-of-india.pdf" class="citation-link text-xs">DNA Evidence for Bene Israel</a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="py-2 px-3">التشابه مع الكوهانيم والسامريين</td>
+                        <td class="py-2 px-3 text-center">
+                          <span class="data-highlight text-xs">قوي</span>
+                        </td>
+                        <td class="py-2 px-3">
+                          <a href="https://selfhack.com/blog/cohen-modal-haplotype/" class="citation-link text-xs">Cohen Modal Haplotype Studies</a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="py-2 px-3">الغياب النسبي للسلالات الهندية على Y</td>
+                        <td class="py-2 px-3 text-center">
+                          <span class="data-highlight text-xs">قوي</span>
+                        </td>
+                        <td class="py-2 px-3">
+                          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4806850/" class="citation-link text-xs">PLOS ONE 2016</a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="py-2 px-3">التحليل الجينومي الشامل</td>
+                        <td class="py-2 px-3 text-center">
+                          <span class="data-highlight text-xs">متوسط</span>
+                        </td>
+                        <td class="py-2 px-3">
+                          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4806850/" class="citation-link text-xs">PLOS ONE 2016</a>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="pull-quote">
+              &#34;تتكامل ثلاثة خطوط أدلة مستقلة لتُشكل استنتاجاً قوياً حول السلالة الأرجح لبني إسرائيل&#34;
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8 mb-8">
+            <div class="bento-card">
+              <h4 class="font-semibold text-lg mb-4">حدود اليقين</h4>
+              <div class="space-y-3">
+                <div class="p-3 bg-amber-50 rounded">
+                  <h5 class="font-medium text-amber-800 mb-1">السلالات Y الفرعية</h5>
+                  <p class="text-sm text-amber-700">بحاجة لدراسة Big Y لعينة كبيرة من بيني إسرائيل</p>
+                </div>
+                <div class="p-3 bg-red-50 rounded">
+                  <h5 class="font-medium text-red-800 mb-1">المجموعات المدّعية الأخرى</h5>
+                  <p class="text-sm text-red-700">بحاجة لدراسات منهجية على البشتون وبني مناسه</p>
+                </div>
+                <div class="p-3 bg-purple-50 rounded">
+                  <h5 class="font-medium text-purple-800 mb-1">العينات الأثرية</h5>
+                  <p class="text-sm text-purple-700">بحاجة لتطور تقنيات الحمض النووي القديم</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bento-card">
+              <h4 class="font-semibold text-lg mb-4">آفاق المستقبل</h4>
+              <div class="space-y-3">
+                <div class="p-3 bg-green-50 rounded">
+                  <div class="flex items-center mb-1">
+                    <i class="fas fa-flask text-green-600 mr-2"></i>
+                    <span class="font-medium text-green-800">تقنيات aDNA</span>
+                  </div>
+                  <p class="text-sm text-green-700">إمكانية فحص عينات إسرائيلية أثرية من العصر الحديدي</p>
+                </div>
+                <div class="p-3 bg-blue-50 rounded">
+                  <div class="flex items-center mb-1">
+                    <i class="fas fa-globe text-blue-600 mr-2"></i>
+                    <span class="font-medium text-blue-800">دراسات واسعة</span>
+                  </div>
+                  <p class="text-sm text-blue-700">بحاجة لدراسات على المجموعات المدّعية في جنوب آسيا</p>
+                </div>
+                <div class="p-3 bg-indigo-50 rounded">
+                  <div class="flex items-center mb-1">
+                    <i class="fas fa-puzzle-piece text-indigo-600 mr-2"></i>
+                    <span class="font-medium text-indigo-800">تكامل الأدلة</span>
+                  </div>
+                  <p class="text-sm text-indigo-700">بين الوراثة والآثار والنصوص التاريخية واللغويات</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center">
+            <img src="https://kimi-web-img.moonshot.cn/img/framerusercontent.com/7d94fe77e8926ec31376c483c15691846297ed0c.jpg" alt="تكامل الحمض النووي مع العلوم الإنسانية" class="w-full max-w-2xl mx-auto h-48 object-cover rounded-2xl shadow-lg opacity-80" size="medium" aspect="wide" query="تكامل الأدلة العلمية" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="py-12 px-8 bg-gray-900 text-white">
+        <div class="container mx-auto max-w-4xl text-center">
+          <div class="mb-8">
+            <h3 class="serif text-2xl font-semibold mb-4">المراجع والمصادر</h3>
+            <div class="grid md:grid-cols-2 gap-4 text-sm">
+              <div class="p-4 bg-gray-800 rounded-lg">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4806850/" class="citation-link text-blue-400">
+                  <i class="fas fa-file-alt mr-2"></i>
+                  Glicksman &amp; Keinan, PLOS ONE 2016 - Genome-Wide Analysis of Bene Israel
+                </a>
+              </div>
+              <div class="p-4 bg-gray-800 rounded-lg">
+                <a href="https://rationalbelief.org.il/wp-content/uploads/2016/07/Tracing_the_yDNA_Lineage_of_Aharon_Aaron.pdf" class="citation-link text-green-400">
+                  <i class="fas fa-dna mr-2"></i>
+                  Tracing the yDNA Lineage of Aharon the Priest - Cohen Modal Haplotype Study
+                </a>
+              </div>
+              <div class="p-4 bg-gray-800 rounded-lg">
+                <a href="https://download.yutorah.org/2014/1053/813258/dna-evidence-for-the-bene-israel-of-india.pdf" class="citation-link text-purple-400">
+                  <i class="fas fa-microscope mr-2"></i>
+                  DNA Evidence for the Bene Israel of India - Y-Chromosome Analysis
+                </a>
+              </div>
+              <div class="p-4 bg-gray-800 rounded-lg">
+                <a href="https://selfhack.com/blog/cohen-modal-haplotype/" class="citation-link text-amber-400">
+                  <i class="fas fa-book mr-2"></i>
+                  Cohen Modal Haplotype - Origins and Genetic Evidence
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-t border-gray-700 pt-8">
+            <p class="text-gray-400 text-sm">
+              هذا التقرير يستند إلى الأدلة العلمية المتاحة حتى تاريخ النشر. البحث في هذا المجال متطور، وتُوصى بمراجعة الدراسات الجديدة للحصول على أحدث المعلومات.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script>
+        // Initialize Mermaid
+        mermaid.initialize({ 
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#E8D5C4',
+                primaryTextColor: '#2C1810',
+                primaryBorderColor: '#8B5A3C',
+                lineColor: '#8B5A3C',
+                secondaryColor: '#D4A574',
+                tertiaryColor: '#F5F1EB',
+                background: '#FFFFFF',
+                mainBkg: '#FFFFFF',
+                secondBkg: '#E8D5C4',
+                tertiaryBkg: '#F5F1EB',
+                fontFamily: 'Inter, sans-serif',
+                fontSize: '14px'
+            },
+            flowchart: {
+                useMaxWidth: false,
+                htmlLabels: true,
+                curve: 'basis'
+            },
+            securityLevel: 'loose'
+        });
+
+        // Initialize Mermaid Controls for zoom and pan
+        function initializeMermaidControls() {
+            const containers = document.querySelectorAll('.mermaid-container');
+
+            containers.forEach(container => {
+            const mermaidElement = container.querySelector('.mermaid');
+            let scale = 1;
+            let isDragging = false;
+            let startX, startY, translateX = 0, translateY = 0;
+
+            // Touch state
+            let isTouch = false;
+            let touchStartTime = 0;
+            let initialDistance = 0;
+            let initialScale = 1;
+            let isPinching = false;
+
+            // Zoom controls
+            const zoomInBtn = container.querySelector('.zoom-in');
+            const zoomOutBtn = container.querySelector('.zoom-out');
+            const resetBtn = container.querySelector('.reset-zoom');
+            const fullscreenBtn = container.querySelector('.fullscreen');
+
+            function updateTransform() {
+                mermaidElement.style.transform = `translate(${translateX}px, ${translateY}px) scale(${scale})`;
+
+                if (scale > 1) {
+                container.classList.add('zoomed');
+                } else {
+                container.classList.remove('zoomed');
+                }
+
+                mermaidElement.style.cursor = isDragging ? 'grabbing' : 'grab';
+            }
+
+            if (zoomInBtn) {
+                zoomInBtn.addEventListener('click', () => {
+                scale = Math.min(scale * 1.25, 4);
+                updateTransform();
+                });
+            }
+
+            if (zoomOutBtn) {
+                zoomOutBtn.addEventListener('click', () => {
+                scale = Math.max(scale / 1.25, 0.3);
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+                updateTransform();
+                });
+            }
+
+            if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                scale = 1;
+                translateX = 0;
+                translateY = 0;
+                updateTransform();
+                });
+            }
+
+            if (fullscreenBtn) {
+                fullscreenBtn.addEventListener('click', () => {
+                if (container.requestFullscreen) {
+                    container.requestFullscreen();
+                } else if (container.webkitRequestFullscreen) {
+                    container.webkitRequestFullscreen();
+                } else if (container.msRequestFullscreen) {
+                    container.msRequestFullscreen();
+                }
+                });
+            }
+
+            // Mouse Events
+            mermaidElement.addEventListener('mousedown', (e) => {
+                if (isTouch) return; // If it's touch device, ignore mouse events
+
+                isDragging = true;
+                startX = e.clientX - translateX;
+                startY = e.clientY - translateY;
+                mermaidElement.style.cursor = 'grabbing';
+                updateTransform();
+                e.preventDefault();
+            });
+
+            document.addEventListener('mousemove', (e) => {
+                if (isDragging && !isTouch) {
+                translateX = e.clientX - startX;
+                translateY = e.clientY - startY;
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseup', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseleave', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            // Get distance between two touch points
+            function getTouchDistance(touch1, touch2) {
+                return Math.hypot(
+                touch2.clientX - touch1.clientX,
+                touch2.clientY - touch1.clientY
+                );
+            }
+
+            // Touch Events - التعامل مع الأحداث اللمسية
+            mermaidElement.addEventListener('touchstart', (e) => {
+                isTouch = true;
+                touchStartTime = Date.now();
+
+                if (e.touches.length === 1) {
+                // Single finger drag
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+
+                } else if (e.touches.length === 2) {
+                // Two finger pinch
+                isPinching = true;
+                isDragging = false;
+
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                initialDistance = getTouchDistance(touch1, touch2);
+                initialScale = scale;
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchmove', (e) => {
+                if (e.touches.length === 1 && isDragging && !isPinching) {
+                // Single finger drag
+                const touch = e.touches[0];
+                translateX = touch.clientX - startX;
+                translateY = touch.clientY - startY;
+                updateTransform();
+
+                } else if (e.touches.length === 2 && isPinching) {
+                // Two finger pinch
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                const currentDistance = getTouchDistance(touch1, touch2);
+
+                if (initialDistance > 0) {
+                    const newScale = Math.min(Math.max(
+                    initialScale * (currentDistance / initialDistance),
+                    0.3
+                    ), 4);
+                    scale = newScale;
+                    updateTransform();
+                }
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchend', (e) => {
+                // Reset states
+                if (e.touches.length === 0) {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                // Delay reset of isTouch to avoid mouse events immediately after touch
+                setTimeout(() => {
+                    isTouch = false;
+                }, 100);
+                } else if (e.touches.length === 1 && isPinching) {
+                // Switch from pinch to drag
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+                }
+
+                updateTransform();
+            });
+
+            mermaidElement.addEventListener('touchcancel', (e) => {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                setTimeout(() => {
+                isTouch = false;
+                }, 100);
+
+                updateTransform();
+            });
+
+            // Enhanced wheel zoom with better center point handling
+            container.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                const rect = container.getBoundingClientRect();
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const delta = e.deltaY > 0 ? 0.9 : 1.1;
+                const newScale = Math.min(Math.max(scale * delta, 0.3), 4);
+
+                // Adjust translation to zoom towards center
+                if (newScale !== scale) {
+                const scaleDiff = newScale / scale;
+                translateX = translateX * scaleDiff;
+                translateY = translateY * scaleDiff;
+                scale = newScale;
+
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+
+                updateTransform();
+                }
+            });
+
+            // Initialize display
+            updateTransform();
+            });
+        }
+
+        // Table of Contents functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const tocLinks = document.querySelectorAll('.toc-link');
+            const sections = document.querySelectorAll('section[id], div[id]');
+            
+            // Smooth scrolling for TOC links
+            tocLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Active section highlighting
+            function updateActiveSection() {
+                let currentActive = null;
+                sections.forEach(section => {
+                    const rect = section.getBoundingClientRect();
+                    if (rect.top <= 100 && rect.bottom >= 100) {
+                        currentActive = section;
+                    }
+                });
+                
+                tocLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (currentActive && link.getAttribute('href') === '#' + currentActive.id) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+            
+            window.addEventListener('scroll', updateActiveSection);
+            updateActiveSection(); // Initial call
+
+            // Initialize mermaid controls
+            initializeMermaidControls();
+
+            // Toggle TOC on small screens
+            const toc = document.getElementById('toc');
+            const tocToggle = document.getElementById('toc-toggle');
+            
+            if (tocToggle) {
+                tocToggle.addEventListener('click', () => {
+                    toc.classList.toggle('mobile-open');
+                });
+            }
+            
+            // Close TOC when clicking on a link (small screens)
+            tocLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth <= 1024) {
+                        toc.classList.remove('mobile-open');
+                    }
+                });
+            });
+        });
+    </script>
+  
+
+</body></html>
